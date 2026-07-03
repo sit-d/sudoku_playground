@@ -1,0 +1,24 @@
+# fasm / Windows build outputs from Sudoku.asm
+Sudoku.exe
+Sudoku.obj
+Sudoku.pdb
+Sudoku.ilk
+*.fas
+*.lst
+*.map
+*.sym
+
+# Wolfram / Mathematica local scratch files
+*.nb~
+*.wl~
+*.wls~
+*.mx
+*.wdx
+*.wxf
+$UserBaseDirectory/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
